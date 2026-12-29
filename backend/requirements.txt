@@ -1,0 +1,32 @@
+# Resume Screening Automation - backend dependencies
+# -----------------------------------------------
+# Install with:
+#   python -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r requirements.txt
+#   python -m spacy download en_core_web_sm
+#
+# NOTE: `pypdf` is the actively maintained successor to the deprecated `PyPDF2`.
+#       It exposes the same API, so swap-in replacements are trivial.
+
+# --- Web framework ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.20        # required for FastAPI file uploads
+
+# --- PDF text extraction ---
+pypdf>=5.0
+
+# --- NLP / ML pipeline ---
+spacy>=3.8
+scikit-learn>=1.5
+numpy>=2.0
+
+# --- Dummy data generation (PDF authoring) ---
+reportlab>=4.2
+
+# --- Optional: BERT embedding upgrade -----------------
+# Uncomment to enable the sentence-transformers matching path in nlp/matcher.py.
+# Heavy: pulls in PyTorch and downloads a ~400 MB model on first use.
+# sentence-transformers>=3.0
+# torch>=2.2

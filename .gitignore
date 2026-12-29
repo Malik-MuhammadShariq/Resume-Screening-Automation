@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Generated data (regenerate with generate_dummy_data.py)
+backend/data/resumes/*.pdf
+backend/data/sample_job_description.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
